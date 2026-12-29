@@ -1,0 +1,16 @@
+{
+  "name": "social-media-skills",
+  "description": "Small teams and creators who want a posting plan they can keep, posts that fit each platform and replies that build trust. 16 skills.",
+  "owner": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "plugins": [
+    {
+      "name": "social-media-skills",
+      "source": "./",
+      "description": "Small teams and creators who want a posting plan they can keep, posts that fit each platform and replies that build trust. 16 skills.",
+      "category": "productivity"
+    }
+  ]
+}

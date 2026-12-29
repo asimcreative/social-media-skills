@@ -1,0 +1,22 @@
+{
+  "name": "social-media-skills",
+  "version": "1.0.0",
+  "description": "Small teams and creators who want a posting plan they can keep, posts that fit each platform and replies that build trust. 16 skills.",
+  "author": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "homepage": "https://asimcreative.github.io/social-media-skills/",
+  "repository": "https://github.com/asimcreative/social-media-skills",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "skills",
+    "social-media",
+    "social-media-marketing",
+    "content-calendar"
+  ]
+}
