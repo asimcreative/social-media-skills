@@ -1,10 +1,10 @@
 ---
 name: social-profile-audit
-description: Audits a brand or creator's social profiles one by one, covering name and handle consistency, profile photo, bio, link, contact details, pinned posts, highlights, verification of real details and signs of neglect, and returns a prioritised fix list with rewritten bios. Use when someone asks to "audit my social profiles", "fix my bio", "optimise my Instagram profile", "what should my LinkedIn headline say", "check my social accounts", or before a launch or rebrand.
+description: Audits a brand or creator's social media profiles one by one, covering name and handle consistency, profile photo, bio, link, contact details, pinned posts, highlights, admin access and signs of neglect, and returns a ranked fix list with rewritten bios. Use when someone asks to "audit my social media", "fix my bio", "Instagram bio ideas", "optimise my social profiles", "what should my LinkedIn headline say", "check my social accounts", or prepares for a launch or rebrand.
 license: MIT
 ---
 
-# Social Profile Audit
+# Social Media Profile Audit and Bio Rewrite
 
 A profile is the page people visit after a post interests them. In a few seconds it has to answer: who is this, what do they offer me, and why should I follow or click? Profiles drift over time: an old link, a closed location, a bio written for last year's offer. This skill checks every profile against the same list and returns fixes ranked by impact.
 

@@ -1,10 +1,10 @@
 ---
 name: post-performance-review
-description: Explains why a social post did well or badly by comparing it with the account's own typical results for the same format, checking where views came from, separating hook, topic, format, timing and paid effects, and turning the finding into one test for the next posts. Use when someone asks "why did this post flop", "why did this go viral", "my reach dropped", "which posts work best", "best time to post for my account", or shares post analytics and wants an explanation.
+description: Explains why a social post did well or badly by comparing it with the account's own median and middle range for the same format and age, checking where views came from, separating hook, topic, format, timing and paid effects, and turning the finding into one test. Use when someone asks "why did my post flop", "why did my reach drop", "why did this go viral", "low views on reels", "best time to post for my account", "am I shadowbanned", or shares post analytics and wants an explanation.
 license: MIT
 ---
 
-# Post Performance Review
+# Post Performance Review: Why a Post Flopped
 
 "Why did this post do badly?" usually gets answered with a shrug at the algorithm. There is often a clearer answer in the account's own data: the post was a different format, the opening lost people early, it went out at an odd time, or it was simply a normal result that looked low next to last week's outlier. This skill compares fairly, then turns the finding into a test.
 
@@ -32,7 +32,9 @@ Avg watch:  median 7.5 s
 Post in question: 900 views, 9 saves, 4.1 s average watch
 ```
 
-Use the median and the middle half (25th to 75th percentile) rather than the average. If the post sits inside the middle half, it was a normal post. Tell the user that plainly; it saves them from fixing what is not broken. If it sits outside, look for why.
+In a spreadsheet, with the baseline posts' views in B2:B21, the median is `=MEDIAN(B2:B21)` and the middle half runs from `=QUARTILE(B2:B21,1)` to `=QUARTILE(B2:B21,3)`. Leave the post in question out of its own baseline, and leave out boosted posts unless every post was boosted.
+
+Use the median and the middle half (25th to 75th percentile) rather than the average. If the post sits inside the middle half, it was a normal post. Tell the user that plainly; it saves them from fixing what is not broken. If it sits outside, look for why. In the example, 900 views is half the median and below the bottom of the middle half (1,100), and the average watch of 4.1 s is just over half the usual 7.5 s, so the opening is the first place to look.
 
 ## Where the difference came from
 
@@ -60,6 +62,8 @@ Test: next 6 short videos open on the result; keep topic mix and posting times t
 Measure: share of viewers still watching after the first few seconds, average watch time
 Review on: date, after all 6 are out
 ```
+
+Decide before the test how you will read it. A fair rule for small accounts: call it a likely win only if most of the test posts (say 5 of 6) beat the baseline median on the measured metric, and treat anything less as no clear answer. Six posts cannot prove a cause; they can show a direction worth keeping. Eight posts in the finding above is also a small sample, which is why the next step is a test and not a rule.
 
 Keep everything else steady so the test means something. If the user also wants a best posting time, design a simple rotation over several weeks and compare medians by time slot, with enough posts per slot to be worth reading.
 

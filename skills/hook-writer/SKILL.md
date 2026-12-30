@@ -1,10 +1,10 @@
 ---
 name: hook-writer
-description: Writes and tests opening lines, first video frames, titles and thumbnail text that make the right people stop scrolling, using proven patterns, a promise the post actually keeps, and a simple way to compare hooks with the account's own data. Use when someone asks for "hooks", "a better first line", "how to start my reel", "opening line for a TikTok", "scroll-stopping title", or says people do not watch past the first seconds.
+description: Writes and tests opening lines, first video frames, titles and thumbnail text that stop the right people scrolling, using hook patterns, a promise the post actually keeps, and a hook log that compares patterns with the account's own retention data. Use when someone asks for "hooks", "hook ideas for reels", "a better first line", "how to start my TikTok", "YouTube title ideas", "scroll-stopping opening", or says people stop watching in the first few seconds.
 license: MIT
 ---
 
-# Hook Writer
+# Hook Writer for Videos, Posts and Titles
 
 The hook is the part of a post people see before they decide to stay: the first line of text, the first frame and first spoken words of a video, the title and thumbnail of a long video, the first slide of a carousel. A good hook makes a specific promise to a specific reader, and the rest of the post keeps it. A hook that promises more than the post gives wins the first second and loses the follower.
 

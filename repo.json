@@ -1,27 +1,84 @@
 {
   "name": "social-media-skills",
   "title": "Social Media Skills",
-  "headline": "small teams and creators who want a posting plan they can keep, posts that fit each platform and replies that build trust",
-  "description": "Agent skills for social media: plans, formats, captions, replies",
-  "intro": "Social Media Skills is a free, open-source collection of 16 agent skills for running social media accounts: planning posts, adapting them to each platform, writing captions and hooks, replying to the community and reporting each month. Each skill is a SKILL.md file that teaches an agent the questions to ask, the order of work, the traps and the checks for one social media job. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.",
+  "headline": "social media marketing, with a content calendar, captions, hooks, hashtags, comment replies and monthly reports for small teams and creators",
+  "description": "Social media marketing agent skills: content calendar, captions, hooks",
+  "intro": "Social Media Skills is a free, open-source collection of 16 agent skills for social media marketing and management: a content calendar and content pillars, captions, hooks, hashtags, carousels, cross-posting, replies to comments and DMs, crisis statements and a monthly social media report. Each skill is a SKILL.md file that teaches an agent the questions to ask, the order of work, the traps and the checks for one social media job. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.",
   "audience": "For small business owners, freelancers, creators and in-house marketers who run social accounts with little time and no big agency behind them. You get skills that size a content calendar to the hours you really have, turn one idea into native posts per platform, write captions and hooks that keep their promise, handle angry comments and the first hours of a crisis calmly, get permission before reposting customer content, and report results with honest definitions and three decisions for next month. The agent drafts and checks; it never posts, replies or deletes anything without your OK.",
   "accent": "#5b2160",
   "category": "productivity",
-  "topics": ["agent-skills", "ai-agents", "claude-code", "codex", "skills", "social-media", "social-media-marketing", "content-calendar", "content-strategy", "community-management", "captions", "hooks", "social-media-report", "hashtags", "user-generated-content", "crisis-communication", "carousel", "content-repurposing"],
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "skills",
+    "social-media",
+    "social-media-marketing",
+    "content-calendar",
+    "social-media-management",
+    "content-strategy",
+    "content-marketing",
+    "community-management",
+    "copywriting",
+    "hashtags",
+    "instagram",
+    "linkedin",
+    "tiktok",
+    "user-generated-content",
+    "crisis-communication",
+    "content-repurposing"
+  ],
   "tryFirst": [
-    { "problem": "I post randomly and keep running out of ideas.", "skill": "social-content-calendar" },
-    { "problem": "Write a caption for this photo that does not sound like an ad.", "skill": "caption-writer" },
-    { "problem": "People stop watching my videos in the first few seconds.", "skill": "hook-writer" },
-    { "problem": "Someone left an angry comment on our post. What do we say?", "skill": "negative-comment-response" },
-    { "problem": "Why did this post get half the usual views?", "skill": "post-performance-review" },
-    { "problem": "My client wants a monthly social media report.", "skill": "monthly-social-report" }
+    {
+      "problem": "I post randomly and keep running out of ideas.",
+      "skill": "social-content-calendar"
+    },
+    {
+      "problem": "Write a caption for this photo that does not sound like an ad.",
+      "skill": "caption-writer"
+    },
+    {
+      "problem": "People stop watching my reels in the first few seconds.",
+      "skill": "hook-writer"
+    },
+    {
+      "problem": "Someone left an angry comment on our post. What do we say?",
+      "skill": "negative-comment-response"
+    },
+    {
+      "problem": "Why did this post get half the usual views?",
+      "skill": "post-performance-review"
+    },
+    {
+      "problem": "My client wants a monthly social media report and I do not know what to put in it.",
+      "skill": "monthly-social-report"
+    }
   ],
   "faq": [
-    { "q": "How often should I post on social media?", "a": "As often as your team can keep up with good posts and replies for months, not weeks. Platforms publish their own guidance and it changes, so start from your real hours, hold a steady rhythm and adjust using your own results." },
-    { "q": "What are content pillars?", "a": "Content pillars are three to five recurring topics an account posts about, each tied to something the audience needs and something the business can prove. They make planning faster because every idea either fits a pillar or is dropped." },
-    { "q": "How many hashtags should I use?", "a": "There is no fixed number that works everywhere. How much hashtags matter differs by platform and changes over time, so check each platform's current creator guidance and use a few specific, on-topic tags rather than many generic ones." },
-    { "q": "Should I delete negative comments?", "a": "Not if they are honest criticism. Reply calmly, fix what you can and move details to a private message. Hide or remove only comments that break your published rules, such as hate, threats, spam, scams or personal data." },
-    { "q": "Can I repost a customer's photo if they tagged my brand?", "a": "A tag is not permission. Ask the creator for permission for the specific use, credit them, and keep a record of their reply, especially before using their content in ads or on your website." },
-    { "q": "What should a monthly social media report include?", "a": "A short headline on the month's goal and result, a few goal and health metrics with stated definitions, the top and bottom posts with reasons, community activity, paid results kept separate from organic, and three decisions for next month." }
+    {
+      "q": "How often should I post on social media?",
+      "a": "As often as your team can keep up good posts and replies for months, not weeks. Platforms publish their own guidance and it changes, so start from the hours you really have, hold a steady rhythm and adjust using your own results."
+    },
+    {
+      "q": "What are content pillars?",
+      "a": "Content pillars are three to five recurring topics an account posts about, each tied to something the audience needs and something the business can prove. They make planning faster because every idea either fits a pillar or is dropped."
+    },
+    {
+      "q": "How many hashtags should I use on Instagram?",
+      "a": "There is no fixed number that works everywhere, and platform advice on hashtags changes over time. Check the platform's current creator guidance and use a few specific, on-topic tags, and put the words people search for in the caption and on-screen text too."
+    },
+    {
+      "q": "How do you respond to negative comments on social media?",
+      "a": "Reply in public, calmly and quickly, with a specific apology or correction, then move order or account details to a private message. Do not delete honest criticism; hide or remove only comments that break your published rules, such as hate, threats, spam, scams or personal data."
+    },
+    {
+      "q": "Can I repost a customer's photo if they tagged my brand?",
+      "a": "A tag is not permission. Ask the creator for permission for the specific use, credit them, and keep a record of their reply, and ask again before using it in ads or on your website."
+    },
+    {
+      "q": "How do you calculate engagement rate?",
+      "a": "Divide a post's engagements (reactions, comments, shares and saves) by its reach, its views or the follower count, then multiply by 100. The three methods give different numbers, so state which one you use and never compare rates worked out in different ways."
+    }
   ]
 }
