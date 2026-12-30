@@ -1,10 +1,10 @@
 ---
 name: social-content-calendar
-description: Builds a realistic monthly social media calendar from the team's actual capacity, business dates and content pillars, with one row per post that says the platform, format, goal, owner, asset status and publish date. Use when someone asks for a "content calendar", "posting schedule", "what should I post this month", "social media plan for next month", or says they post randomly and keep running out of ideas.
+description: Builds a realistic monthly social media content calendar sized to the hours the team really has, placed around business dates and content pillars, with one row per post for platform, format, goal, owner, status and publish date, plus open slots for news. Use when someone asks for a "content calendar", "social media calendar template", "posting schedule", "what should I post this month", "social media plan for next month", "how often should I post", or says they post randomly and run out of ideas.
 license: MIT
 ---
 
-# Social Content Calendar
+# Social Media Content Calendar
 
 A calendar is a promise the team can keep, not a wish list. Most calendars fail in week two because they were planned for a team twice the real size. This skill sizes the plan to the hours available first, then fills the slots with posts that each have one clear job.
 
@@ -36,7 +36,7 @@ Text-only post       0.25                            2   = 0.5
 Total                                                        4.0
 ```
 
-These numbers are only an example. If the total goes over the hours left, cut posts, not replies. An account that posts often and ignores comments looks worse than one that posts less and answers everyone.
+These numbers are only an example: 2 x 0.75 + 1 x 2.0 + 2 x 0.25 = 4.0 hours, which exactly fills the 4 hours left, so there is no slack. A plan with zero slack breaks the first week someone is ill or a video needs a reshoot; aim to fill about four fifths of the hours and keep the rest as buffer. If the total goes over the hours left, cut posts, not replies. An account that posts often and ignores comments looks worse than one that posts less and answers everyone.
 
 Consistency beats volume. A steady rhythm the team can hold for six months is worth more than a burst that stops. Platforms publish their own guidance on posting frequency and it changes; do not quote a "best" number of posts per day from memory.
 

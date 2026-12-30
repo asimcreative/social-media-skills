@@ -1,10 +1,10 @@
 ---
 name: social-crisis-holding-statement
-description: Guides the first hours of a social media crisis, such as a viral complaint, product problem, staff misconduct, outage or offensive post, by pausing scheduled posts, gathering facts, naming one decision maker, drafting a short holding statement and update plan, and logging every step. Use when someone says "we are getting slammed online", "our post went viral for the wrong reason", "PR crisis on social", "what do we post now", "we need a statement", or mentions a sudden flood of angry comments.
+description: Guides the first hours of a social media crisis, such as a viral complaint, product safety problem, staff misconduct, outage or offensive post, by pausing scheduled posts, gathering facts, naming one decision maker, drafting a short holding statement and update plan, and logging every step. Use when someone says "we are getting slammed online", "our post went viral for the wrong reason", "social media crisis", "PR crisis statement", "holding statement example", "what do we post now", or reports a sudden flood of angry comments.
 license: MIT
 ---
 
-# Social Crisis Holding Statement
+# Social Media Crisis Holding Statement
 
 In a crisis the first public message rarely needs to explain everything. It needs to show the brand has seen the problem, is taking it seriously, and will say more by a stated time. Silence reads as hiding; a fast, wrong explanation is worse. This skill runs the first hours in a fixed order and drafts the holding statement for people with authority to approve.
 
@@ -24,7 +24,7 @@ A single angry customer is not a crisis. Use negative-comment-response for that.
 
 1. **Pause scheduled posts and ads** on all accounts. A cheerful promo going out mid-crisis makes it worse. Ask the user to do this or approve the agent doing it in their scheduling tool.
 2. **Name one decision maker** for public statements, and who else must sign off (legal, leadership, the person affected). Write the names down.
-3. **Stop individual replies** except for the safety cases in the playbook, until there is an approved line. Team members should not reply from personal accounts.
+3. **Stop individual replies** except for urgent safety cases (someone in danger, see community-reply-playbook), until there is an approved line. Team members should not reply from personal accounts.
 4. **Collect facts.** What happened, when, who is affected, what is known for sure and what is not. Keep a timestamped log.
 5. **Capture what is out there.** Screenshots with dates of the original post, the main complaints and any coverage. Do not delete the original post yet without the decision maker's call; removal can look like a cover-up, and the record may be needed.
 6. **Draft the holding statement** and get it approved.
@@ -43,8 +43,10 @@ A single angry customer is not a crisis. Use negative-comment-response for that.
 Example, for a hypothetical food brand:
 
 ```text
-We have received reports that some jars of our chilli sauce from one batch may contain glass. We are taking this very seriously. We have stopped sales of that batch while we investigate with our supplier. If you have a jar with batch code 24-117, please do not eat it and contact us at [approved contact]. We will post an update here by 6 pm today.
+We have received reports that some jars of our chilli sauce from one batch may contain glass. We are taking this very seriously. We have stopped sales of that batch while we investigate with our supplier. If you have a jar with batch code 24-117, please do not eat it and contact us at [approved contact]. We will post an update here by 6 pm [time zone] today.
 ```
+
+Every detail in that example (the batch code, the action taken, the update time) is invented for illustration. In a real statement each one must be confirmed by the decision maker, and a wrong batch code does real harm. For a product safety issue, check whether a regulator or recall body sets the wording or the channels, since that differs by country and may override the brand's own draft.
 
 Keep it short, factual and in plain words. Do not speculate on causes, blame suppliers or staff by name, or downplay. Do not admit legal fault or make offers of compensation without legal sign-off; these are decisions for the decision maker, not the social team.
 

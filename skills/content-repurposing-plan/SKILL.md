@@ -1,12 +1,12 @@
 ---
 name: content-repurposing-plan
-description: Turns one long piece of content, such as a blog post, webinar, podcast episode, talk or long video, into a set of social posts that each stand alone, with a source map, clip and quote list, formats per platform, a spread-out schedule and credit for guests. Use when someone asks to "repurpose this", "turn my blog into social posts", "cut clips from this video", "make posts from my podcast", "content atomization", or wants more posts without more filming.
+description: Turns one long piece of content, such as a blog post, webinar, podcast episode, talk or YouTube video, into social posts that each stand alone, with a source map, clip and quote list, format per platform, a spread-out schedule and consent and credit for guests. Use when someone asks to "repurpose content", "turn my blog into social posts", "cut clips from this video", "make short clips from my podcast", "content atomization", or wants more posts without more filming.
 license: MIT
 ---
 
-# Content Repurposing Plan
+# Content Repurposing Plan for Social Posts
 
-One good long piece usually holds a month of social posts. The work is finding the parts that stand alone, reshaping each for its platform, and spacing them out so the audience gets value each time rather than the same post five times. This skill turns a source into a numbered list of posts with a plan for each.
+One good long piece can often supply several weeks of social posts, though how many depends on how much it really says. The work is finding the parts that stand alone, reshaping each for its platform, and spacing them out so the audience gets value each time rather than the same post five times. This skill turns a source into a numbered list of posts with a plan for each.
 
 ## Collect the source
 
@@ -59,6 +59,10 @@ Space the pieces out. Mixing them with other pillars over several weeks keeps th
 ## Video clip notes for the editor
 
 For each clip give: start and end time, the line it should open on, on-screen text, any words to bleep or cut, required captions, aspect ratio for the platform, and whether to add a title card at the end. Ask the editor to recompose for vertical rather than crop blindly, so faces and slides stay in frame.
+
+Two traps with timestamps. Transcript times drift when the source was edited after the transcript was made, so the editor should check each start point against the final file. And a clip that starts mid-sentence must still be true to what was said: if the speaker went on to say "but that is wrong", the clip cannot end before the "but".
+
+Music, slides and screen recordings inside the source may carry their own rights. A track licensed for a live webinar or a podcast is not always licensed for short social clips. Ask the user to check before the editor cuts any clip with music in it.
 
 ## Check before handing over
 

@@ -1,10 +1,10 @@
 ---
 name: repost-permission-request
-description: Gets clear, recorded permission before a brand reposts customer photos, videos, reviews or creator content, by writing a short request message, stating exactly how the content will be used, crediting the creator correctly and keeping a permission log, and never assuming a tag means consent. Use when someone asks "can I repost this customer photo", "user-generated content permission", "how to ask to share a post", "UGC rights", "can we use this review in an ad", or wants to feature followers' content.
+description: Gets clear, recorded permission before a brand reposts customer photos, videos, reviews or creator content, by writing a short request that states the exact use, crediting the creator, keeping a permission log, and never treating a tag as consent. Use when someone asks "can I repost a customer photo", "how to ask permission to repost on Instagram", "UGC permission message", "user-generated content rights", "can we use this review in an ad", or wants to feature followers' content.
 license: MIT
 ---
 
-# Repost Permission Request
+# Repost Permission for User-Generated Content
 
 Content made by customers and fans is some of the most convincing material a brand can share. It still belongs to the person who made it. Being tagged in a photo does not give a brand the right to repost it, and a repost in the feed is a different use from putting it in a paid ad or on a product page. This skill gets permission in writing, for a stated use, and keeps a record.
 
@@ -68,6 +68,8 @@ One row per piece of content:
 | used where | links to the brand's posts using it |
 
 Store screenshots of the reply in case the original message is deleted. Before reusing content in a new way, check the log and ask again if the new use was not covered.
+
+The log holds personal data (names, handles, messages). Keep it where only the team can see it, keep only what proves the permission, and delete rows for content the brand no longer uses once any agreed period has passed. If a creator later asks the brand to stop using their content, record the date and, unless a signed agreement says otherwise (check it with the user), take it down from the brand's own posts and pages where possible, and do not use it again. Privacy rules on keeping such records differ by country; tell the user to check those that apply to them.
 
 ## If the answer is no, or there is no answer
 

@@ -1,10 +1,10 @@
 ---
 name: content-pillars-setup
-description: Defines three to five content pillars for a brand or creator, each tied to an audience need and a business goal, with example post ideas, formats, proof the brand can show, and a rough share of posts. Use when someone asks for "content pillars", "content themes", "content buckets", "what topics should my brand post about", or says their feed feels random and they do not know what to talk about.
+description: Defines three to five content pillars for a brand or creator from real evidence, each tied to an audience need, a business goal and proof the brand can show, with post ideas, formats, a rough share of posts and a metric per pillar. Use when someone asks for "content pillars", "content pillars examples", "content themes", "content buckets", "what should my brand post about", "social media content ideas for my business", or says their feed feels random.
 license: MIT
 ---
 
-# Content Pillars Setup
+# Content Pillars Setup for a Brand or Creator
 
 A pillar is a topic the account returns to again and again because the audience cares about it and the brand has something real to say. Good pillars make planning fast: every new idea either fits one or gets dropped. This skill builds pillars from evidence, not from a brainstorm of nice words.
 
@@ -41,7 +41,7 @@ Write each pillar as a short name plus one sentence. Example for a hypothetical 
 4. Neighbours         Local suppliers, events and regulars, with their permission.
 ```
 
-Three to five pillars is enough for most accounts. More than five and the feed becomes random again. Fewer than three and the audience gets bored.
+Three to five pillars is enough for most accounts. More than five and the feed becomes random again. Fewer than three and the feed tends to repeat itself within weeks. Treat these counts as a working rule, not a law.
 
 ## Turn each pillar into a working list
 

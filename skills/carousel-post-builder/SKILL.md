@@ -1,10 +1,10 @@
 ---
 name: carousel-post-builder
-description: Plans a multi-slide carousel post slide by slide, with a cover that earns the swipe, one idea per slide, a reading path, readable text sizes, alt text per slide and a final slide with one action, and hands over a design brief. Use when someone asks to "make a carousel", "turn this into slides for Instagram or LinkedIn", "swipe post", "document post", "how many slides", or has a blog post or tips list they want as a slide post.
+description: Plans a carousel post slide by slide, with a cover that earns the swipe, one idea per slide, headlines that tell the story alone, readable text, alt text per slide, one final action and a design brief for whoever makes it. Use when someone asks to "make a carousel", "Instagram carousel ideas", "LinkedIn document post", "turn this blog post into slides", "swipe post", "how many slides should a carousel have", or has a tips list they want as a slide post.
 license: MIT
 ---
 
-# Carousel Post Builder
+# Carousel Post Builder and Slide Plan
 
 A carousel is a short presentation that lives in a feed. People save carousels that teach them something they will want again, and swipe away from ones that bury the point. This skill builds the slide plan and the copy, then hands a clean brief to whoever designs it.
 
@@ -43,7 +43,7 @@ For a hypothetical accounting firm teaching freelancers to keep receipts:
 
 | Slide | Headline | Support |
 | --- | --- | --- |
-| 1 | Lost receipts cost you at tax time | 4 habits that keep them in one place |
+| 1 | Lost receipts make tax time harder | 4 habits that keep them in one place |
 | 2 | Why it matters | Missing records can make expenses harder to claim. Rules differ by country |
 | 3 | 1. Photo it the same day | Use one folder on your phone, named by month |
 | 4 | 2. Name files the same way | date_vendor_amount, for example 2026-03-04_printshop_45 |
@@ -52,7 +52,7 @@ For a hypothetical accounting firm teaching freelancers to keep receipts:
 | 7 | Save this checklist | The four habits in one list |
 | 8 | Questions about your own records? | Ask a qualified accountant in your country. Link in bio |
 
-The tax line on slide 2 is general on purpose. A real post on tax or money needs the user to confirm the facts for their country.
+The tax lines on slides 1 and 2 are general on purpose. A real post on tax or money needs the user to confirm the facts for their country, for example how long records must be kept and whether a photo of a receipt is accepted as a record. Those rules differ by country, so the post should not state them without a source the user has checked.
 
 ## Design brief to hand over
 
@@ -69,6 +69,8 @@ Give the designer:
 ## Alt text and caption
 
 Write alt text for every slide. For text-heavy slides, the alt text should contain the slide's words, because screen readers cannot read text inside images. For image slides, describe what matters.
+
+Not every carousel type takes alt text per slide. Some platforms build carousels from an uploaded PDF document, and some only allow one alt text for the whole post. Ask the user which upload type they will use. Where per-slide alt text is not possible, put the key points of every slide in the caption or the first comment, so the content is still readable without the images.
 
 The caption should not repeat every slide. Give context, why it matters, and the same single action as the last slide. See caption-writer.
 

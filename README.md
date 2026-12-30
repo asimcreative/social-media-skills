@@ -1,6 +1,6 @@
-# Social Media Skills: 16 agent skills for small teams and creators who want a posting plan they can keep, posts that fit each platform and replies that build trust
+# Social Media Skills: 16 agent skills for social media marketing, with a content calendar, captions, hooks, hashtags, comment replies and monthly reports for small teams and creators
 
-**Social Media Skills is a free, open-source collection of 16 agent skills for running social media accounts: planning posts, adapting them to each platform, writing captions and hooks, replying to the community and reporting each month. Each skill is a SKILL.md file that teaches an agent the questions to ask, the order of work, the traps and the checks for one social media job. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.**
+**Social Media Skills is a free, open-source collection of 16 agent skills for social media marketing and management: a content calendar and content pillars, captions, hooks, hashtags, carousels, cross-posting, replies to comments and DMs, crisis statements and a monthly social media report. Each skill is a SKILL.md file that teaches an agent the questions to ask, the order of work, the traps and the checks for one social media job. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.**
 
 [![CI](https://github.com/asimcreative/social-media-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/social-media-skills/actions/workflows/ci.yml) [![Skills: 16](https://img.shields.io/badge/skills-16-0c6b4e.svg)](#all-16-skills) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
@@ -33,22 +33,22 @@ To install by hand, copy a folder from `skills/` into your agent's skills folder
 
 | Skill | What it does |
 | --- | --- |
-| [caption-writer](skills/caption-writer/SKILL.md) | Writes social media captions in the brand's voice that add something the image or video does not already say, with a strong first line, readable line breaks, one call to action, honest claims and the right disclosure, and offers two or three versions to choose from. |
-| [carousel-post-builder](skills/carousel-post-builder/SKILL.md) | Plans a multi-slide carousel post slide by slide, with a cover that earns the swipe, one idea per slide, a reading path, readable text sizes, alt text per slide and a final slide with one action, and hands over a design brief. |
+| [caption-writer](skills/caption-writer/SKILL.md) | Writes social media captions in the brand's voice that add what the photo or video does not show, with a first line that survives the "more" cut-off, one call to action, honest claims and the right ad disclosure, and gives two or three versions to pick from. |
+| [carousel-post-builder](skills/carousel-post-builder/SKILL.md) | Plans a carousel post slide by slide, with a cover that earns the swipe, one idea per slide, headlines that tell the story alone, readable text, alt text per slide, one final action and a design brief for whoever makes it. |
 | [community-reply-playbook](skills/community-reply-playbook/SKILL.md) | Sets up how a brand answers comments, mentions and direct messages, with a daily check routine, reply types, tone rules, saved replies that still sound human, routing to sales or support, response time goals and privacy rules, and drafts replies for the user to approve. |
-| [content-pillars-setup](skills/content-pillars-setup/SKILL.md) | Defines three to five content pillars for a brand or creator, each tied to an audience need and a business goal, with example post ideas, formats, proof the brand can show, and a rough share of posts. |
-| [content-repurposing-plan](skills/content-repurposing-plan/SKILL.md) | Turns one long piece of content, such as a blog post, webinar, podcast episode, talk or long video, into a set of social posts that each stand alone, with a source map, clip and quote list, formats per platform, a spread-out schedule and credit for guests. |
-| [hashtag-keyword-research](skills/hashtag-keyword-research/SKILL.md) | Finds the hashtags and search keywords the target audience really uses on each platform, sorts them by size and relevance, removes banned or off-topic ones, and builds small reusable sets per content pillar, plus keyword-rich captions and alt text for social search. |
-| [hook-writer](skills/hook-writer/SKILL.md) | Writes and tests opening lines, first video frames, titles and thumbnail text that make the right people stop scrolling, using proven patterns, a promise the post actually keeps, and a simple way to compare hooks with the account's own data. |
-| [monthly-social-report](skills/monthly-social-report/SKILL.md) | Produces a one to two page monthly social media report that leads with what happened against the month's goal, explains the numbers with consistent definitions, compares like with like, separates organic from paid, names the top and bottom posts with reasons, and ends with three decisions for next month. |
-| [negative-comment-response](skills/negative-comment-response/SKILL.md) | Handles a single negative comment, complaint, bad review or hostile reply on social media by deciding whether it is a fair complaint, a misunderstanding, a troll or abuse, then drafting a calm public reply, a private follow-up and an internal note, without deleting honest criticism. |
-| [platform-format-adapter](skills/platform-format-adapter/SKILL.md) | Adapts one post idea into native versions for each platform the user is on, changing the format, length, first line, aspect ratio, link placement and call to action, and checks current size and length limits against each platform's own help pages. |
-| [post-performance-review](skills/post-performance-review/SKILL.md) | Explains why a social post did well or badly by comparing it with the account's own typical results for the same format, checking where views came from, separating hook, topic, format, timing and paid effects, and turning the finding into one test for the next posts. |
-| [pre-publish-checklist](skills/pre-publish-checklist/SKILL.md) | Runs a final check on a social post before it goes live, covering facts, spelling, links and tracking, tags and handles, image and video quality, captions and alt text, disclosure, rights and permissions, timing against the news, the right account, and approval, and reports pass or fix per line. |
-| [repost-permission-request](skills/repost-permission-request/SKILL.md) | Gets clear, recorded permission before a brand reposts customer photos, videos, reviews or creator content, by writing a short request message, stating exactly how the content will be used, crediting the creator correctly and keeping a permission log, and never assuming a tag means consent. |
-| [social-content-calendar](skills/social-content-calendar/SKILL.md) | Builds a realistic monthly social media calendar from the team's actual capacity, business dates and content pillars, with one row per post that says the platform, format, goal, owner, asset status and publish date. |
-| [social-crisis-holding-statement](skills/social-crisis-holding-statement/SKILL.md) | Guides the first hours of a social media crisis, such as a viral complaint, product problem, staff misconduct, outage or offensive post, by pausing scheduled posts, gathering facts, naming one decision maker, drafting a short holding statement and update plan, and logging every step. |
-| [social-profile-audit](skills/social-profile-audit/SKILL.md) | Audits a brand or creator's social profiles one by one, covering name and handle consistency, profile photo, bio, link, contact details, pinned posts, highlights, verification of real details and signs of neglect, and returns a prioritised fix list with rewritten bios. |
+| [content-pillars-setup](skills/content-pillars-setup/SKILL.md) | Defines three to five content pillars for a brand or creator from real evidence, each tied to an audience need, a business goal and proof the brand can show, with post ideas, formats, a rough share of posts and a metric per pillar. |
+| [content-repurposing-plan](skills/content-repurposing-plan/SKILL.md) | Turns one long piece of content, such as a blog post, webinar, podcast episode, talk or YouTube video, into social posts that each stand alone, with a source map, clip and quote list, format per platform, a spread-out schedule and consent and credit for guests. |
+| [hashtag-keyword-research](skills/hashtag-keyword-research/SKILL.md) | Finds the hashtags and search phrases the target audience really uses on each platform, checks what each tag contains, drops spammy, restricted or risky ones, builds small sets per content pillar, and places keywords in captions, on-screen text and alt text for social search. |
+| [hook-writer](skills/hook-writer/SKILL.md) | Writes and tests opening lines, first video frames, titles and thumbnail text that stop the right people scrolling, using hook patterns, a promise the post actually keeps, and a hook log that compares patterns with the account's own retention data. |
+| [monthly-social-report](skills/monthly-social-report/SKILL.md) | Produces a one to two page monthly social media report that leads with the result against the month's goal, states metric definitions, compares like with like, keeps paid apart from organic, names top and bottom posts with reasons, and ends with three decisions for next month. |
+| [negative-comment-response](skills/negative-comment-response/SKILL.md) | Handles one negative comment, complaint, bad review or hostile reply on social media by sorting it as a fair complaint, misunderstanding, venting, troll or abuse, then drafting a calm public reply, a private follow-up and an internal note, without deleting honest criticism. |
+| [platform-format-adapter](skills/platform-format-adapter/SKILL.md) | Adapts one post idea into native versions for each platform the user is on, changing format, length, first line, aspect ratio, link placement and call to action, and checks current size and length limits on each platform's own help pages. |
+| [post-performance-review](skills/post-performance-review/SKILL.md) | Explains why a social post did well or badly by comparing it with the account's own median and middle range for the same format and age, checking where views came from, separating hook, topic, format, timing and paid effects, and turning the finding into one test. |
+| [pre-publish-checklist](skills/pre-publish-checklist/SKILL.md) | Runs a final check on a social post before it goes live, covering facts, spelling, links and tracking, handles, image and video quality, captions and alt text, ad disclosure, rights, music licences, timing against the news, the right account and approval, and reports pass or fix per line. |
+| [repost-permission-request](skills/repost-permission-request/SKILL.md) | Gets clear, recorded permission before a brand reposts customer photos, videos, reviews or creator content, by writing a short request that states the exact use, crediting the creator, keeping a permission log, and never treating a tag as consent. |
+| [social-content-calendar](skills/social-content-calendar/SKILL.md) | Builds a realistic monthly social media content calendar sized to the hours the team really has, placed around business dates and content pillars, with one row per post for platform, format, goal, owner, status and publish date, plus open slots for news. |
+| [social-crisis-holding-statement](skills/social-crisis-holding-statement/SKILL.md) | Guides the first hours of a social media crisis, such as a viral complaint, product safety problem, staff misconduct, outage or offensive post, by pausing scheduled posts, gathering facts, naming one decision maker, drafting a short holding statement and update plan, and logging every step. |
+| [social-profile-audit](skills/social-profile-audit/SKILL.md) | Audits a brand or creator's social media profiles one by one, covering name and handle consistency, profile photo, bio, link, contact details, pinned posts, highlights, admin access and signs of neglect, and returns a ranked fix list with rewritten bios. |
 
 ## Good skills to try first
 
@@ -56,10 +56,10 @@ To install by hand, copy a folder from `skills/` into your agent's skills folder
 | --- | --- |
 | I post randomly and keep running out of ideas. | [social-content-calendar](skills/social-content-calendar/SKILL.md) |
 | Write a caption for this photo that does not sound like an ad. | [caption-writer](skills/caption-writer/SKILL.md) |
-| People stop watching my videos in the first few seconds. | [hook-writer](skills/hook-writer/SKILL.md) |
+| People stop watching my reels in the first few seconds. | [hook-writer](skills/hook-writer/SKILL.md) |
 | Someone left an angry comment on our post. What do we say? | [negative-comment-response](skills/negative-comment-response/SKILL.md) |
 | Why did this post get half the usual views? | [post-performance-review](skills/post-performance-review/SKILL.md) |
-| My client wants a monthly social media report. | [monthly-social-report](skills/monthly-social-report/SKILL.md) |
+| My client wants a monthly social media report and I do not know what to put in it. | [monthly-social-report](skills/monthly-social-report/SKILL.md) |
 
 ## Who it is for
 
@@ -89,27 +89,27 @@ You can also name a skill yourself: "Use the social-content-calendar skill."
 
 ### How often should I post on social media?
 
-As often as your team can keep up with good posts and replies for months, not weeks. Platforms publish their own guidance and it changes, so start from your real hours, hold a steady rhythm and adjust using your own results.
+As often as your team can keep up good posts and replies for months, not weeks. Platforms publish their own guidance and it changes, so start from the hours you really have, hold a steady rhythm and adjust using your own results.
 
 ### What are content pillars?
 
 Content pillars are three to five recurring topics an account posts about, each tied to something the audience needs and something the business can prove. They make planning faster because every idea either fits a pillar or is dropped.
 
-### How many hashtags should I use?
+### How many hashtags should I use on Instagram?
 
-There is no fixed number that works everywhere. How much hashtags matter differs by platform and changes over time, so check each platform's current creator guidance and use a few specific, on-topic tags rather than many generic ones.
+There is no fixed number that works everywhere, and platform advice on hashtags changes over time. Check the platform's current creator guidance and use a few specific, on-topic tags, and put the words people search for in the caption and on-screen text too.
 
-### Should I delete negative comments?
+### How do you respond to negative comments on social media?
 
-Not if they are honest criticism. Reply calmly, fix what you can and move details to a private message. Hide or remove only comments that break your published rules, such as hate, threats, spam, scams or personal data.
+Reply in public, calmly and quickly, with a specific apology or correction, then move order or account details to a private message. Do not delete honest criticism; hide or remove only comments that break your published rules, such as hate, threats, spam, scams or personal data.
 
 ### Can I repost a customer's photo if they tagged my brand?
 
-A tag is not permission. Ask the creator for permission for the specific use, credit them, and keep a record of their reply, especially before using their content in ads or on your website.
+A tag is not permission. Ask the creator for permission for the specific use, credit them, and keep a record of their reply, and ask again before using it in ads or on your website.
 
-### What should a monthly social media report include?
+### How do you calculate engagement rate?
 
-A short headline on the month's goal and result, a few goal and health metrics with stated definitions, the top and bottom posts with reasons, community activity, paid results kept separate from organic, and three decisions for next month.
+Divide a post's engagements (reactions, comments, shares and saves) by its reach, its views or the follower count, then multiply by 100. The three methods give different numbers, so state which one you use and never compare rates worked out in different ways.
 
 ### What are agent skills?
 

@@ -1,10 +1,10 @@
 ---
 name: negative-comment-response
-description: Handles a single negative comment, complaint, bad review or hostile reply on social media by deciding whether it is a fair complaint, a misunderstanding, a troll or abuse, then drafting a calm public reply, a private follow-up and an internal note, without deleting honest criticism. Use when someone says "how do I reply to this angry comment", "someone is trashing us online", "respond to a bad review", "should I delete this comment", "a customer is complaining on our post", or pastes a hostile message.
+description: Handles one negative comment, complaint, bad review or hostile reply on social media by sorting it as a fair complaint, misunderstanding, venting, troll or abuse, then drafting a calm public reply, a private follow-up and an internal note, without deleting honest criticism. Use when someone asks "how to respond to negative comments", "how do I reply to this angry comment", "respond to a bad review", "should I delete this comment", "a customer is complaining on our post", or pastes a hostile message.
 license: MIT
 ---
 
-# Negative Comment Response
+# Responding to Negative Comments and Bad Reviews
 
 A single negative comment is a chance to show everyone reading how the brand behaves when things go wrong. Most onlookers judge the reply more than the complaint. This skill works out what kind of comment it is, drafts the reply, and keeps the user from the three classic mistakes: arguing, ignoring, and deleting fair criticism.
 
@@ -49,6 +49,8 @@ Example, for a hypothetical delivery company:
 ```text
 Hi Sam, a cake that arrives squashed on a birthday is a bad outcome, and we are sorry. We would like to make it right. Please send us a message with your order number and we will sort a refund or a replacement today. - Priya
 ```
+
+That reply offers a refund or a replacement and promises "today". Use wording like that only when the user confirms the team is allowed to offer both and can act the same day. Otherwise write what is true: "we will look into it and reply in your messages by [time the team can keep]".
 
 Keep it short. Long public replies look defensive. Do not include facts about the person's order or account in public.
 

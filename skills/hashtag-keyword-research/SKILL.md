@@ -1,10 +1,10 @@
 ---
 name: hashtag-keyword-research
-description: Finds the hashtags and search keywords the target audience really uses on each platform, sorts them by size and relevance, removes banned or off-topic ones, and builds small reusable sets per content pillar, plus keyword-rich captions and alt text for social search. Use when someone asks "what hashtags should I use", "hashtag research", "how many hashtags", "keywords for TikTok or Instagram search", "why do my hashtags not work", or wants their posts found in platform search.
+description: Finds the hashtags and search phrases the target audience really uses on each platform, checks what each tag contains, drops spammy, restricted or risky ones, builds small sets per content pillar, and places keywords in captions, on-screen text and alt text for social search. Use when someone asks "what hashtags should I use", "hashtag research", "how many hashtags on Instagram", "TikTok SEO keywords", "Instagram SEO", "why are my hashtags not working", or wants posts found in app search.
 license: MIT
 ---
 
-# Hashtag and Keyword Research
+# Hashtag and Social Search Keyword Research
 
 People now search inside social apps the way they search the web. Hashtags still help on some platforms and matter little on others, while the words in captions, on-screen text, titles and spoken audio are increasingly what search inside the app reads. This skill finds the terms the audience uses and puts them where each platform looks.
 

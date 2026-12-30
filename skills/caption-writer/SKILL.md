@@ -1,10 +1,10 @@
 ---
 name: caption-writer
-description: Writes social media captions in the brand's voice that add something the image or video does not already say, with a strong first line, readable line breaks, one call to action, honest claims and the right disclosure, and offers two or three versions to choose from. Use when someone asks to "write a caption", "caption for this photo", "make this caption better", "Instagram caption", "LinkedIn post text", or shares a post draft and asks for feedback.
+description: Writes social media captions in the brand's voice that add what the photo or video does not show, with a first line that survives the "more" cut-off, one call to action, honest claims and the right ad disclosure, and gives two or three versions to pick from. Use when someone asks to "write a caption", "caption for this photo", "Instagram caption ideas", "LinkedIn post text", "make my caption better", "caption that does not sound like an ad", or pastes a post draft for feedback.
 license: MIT
 ---
 
-# Caption Writer
+# Social Media Caption Writer
 
 A caption has two jobs: give the reader a reason to stop on this post, and tell them what the post means or what to do next. Most weak captions just describe the picture the reader is already looking at. This skill writes captions that add context, voice and one clear next step.
 
@@ -61,7 +61,7 @@ Total time: two days. Most of it was waiting for glue to set.
 Got a piece like this? Send us a photo by message and we will tell you if it is worth saving.
 ```
 
-The better version tells a story, shows expertise, keeps the shop's voice, and asks for one easy action. The numbers in it must come from the shop, not from the writer.
+The better version tells a story, shows expertise, keeps the shop's voice, and asks for one easy action. The details in it ("ten years", "two days", how the joints were fixed) must come from the shop, not from the writer. If the user has not given them, leave a bracketed gap such as [how long it took] rather than inventing a plausible number.
 
 ## Honesty and disclosure
 
@@ -77,7 +77,8 @@ Offer two or three versions that differ in a real way, for example one short, on
 ## Review before handing over
 
 - Read the first line alone. Would a stranger stop for it?
-- Read the caption without the image. Does it still make sense? It should, for people using screen readers.
+- Read the caption without the image. Does it still make sense? People using screen readers, or on a slow connection where the image has not loaded, meet the words first. Write the image's alt text separately; the caption does not replace it.
+- Check emoji use. Screen readers read each emoji's name aloud, so a row of five emoji becomes five spoken words. Keep them few and never use them in place of key words.
 - Check every fact, name, handle, price and date against what the user gave you.
 - Count calls to action. There should be one.
 - Check the disclosure is present and visible before the "more" cut-off when the post is paid or gifted.

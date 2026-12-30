@@ -1,10 +1,10 @@
 ---
 name: platform-format-adapter
-description: Adapts one post idea into native versions for each platform the user is on, changing the format, length, first line, aspect ratio, link placement and call to action, and checks current size and length limits against each platform's own help pages. Use when someone asks to "cross-post this", "turn this into posts for every platform", "resize for stories and reels", "what format works on each platform", or pastes one post and wants versions for several networks.
+description: Adapts one post idea into native versions for each platform the user is on, changing format, length, first line, aspect ratio, link placement and call to action, and checks current size and length limits on each platform's own help pages. Use when someone asks to "cross-post this", "repost on every platform", "turn this into posts for Instagram, LinkedIn and TikTok", "resize for stories and reels", "what format works on each platform", or pastes one post and wants versions for several networks.
 license: MIT
 ---
 
-# Platform Format Adapter
+# Cross-Posting Adapter for Each Platform
 
 The same idea can work on several platforms, but the same post usually cannot. Each platform rewards a different shape: how the first second looks, how much text shows before a cut-off, whether links in the post body are clickable, and what people come there to do. This skill keeps the idea and rebuilds the post for each place.
 

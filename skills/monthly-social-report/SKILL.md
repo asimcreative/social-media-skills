@@ -1,10 +1,10 @@
 ---
 name: monthly-social-report
-description: Produces a one to two page monthly social media report that leads with what happened against the month's goal, explains the numbers with consistent definitions, compares like with like, separates organic from paid, names the top and bottom posts with reasons, and ends with three decisions for next month. Use when someone asks for a "social media report", "monthly social metrics", "report for my client", "what should I include in a social media report", or exports analytics and wants them made sense of.
+description: Produces a one to two page monthly social media report that leads with the result against the month's goal, states metric definitions, compares like with like, keeps paid apart from organic, names top and bottom posts with reasons, and ends with three decisions for next month. Use when someone asks for a "social media report", "monthly social media report template", "social media report for a client", "what to include in a social media report", "engagement rate calculation", or exports analytics and wants them explained.
 license: MIT
 ---
 
-# Monthly Social Report
+# Monthly Social Media Report
 
 A report is for the person who makes decisions, not for the person who made the posts. It should answer three questions: did we hit the goal, why, and what do we do next month. Pages of screenshots from analytics dashboards answer none of them. This skill builds a short report from exported data with definitions stated and decisions at the end.
 
@@ -35,6 +35,12 @@ Followers    net change = new follows - unfollows
 These choices are examples. What matters is that the report states them and keeps them the same month to month. If a platform changes a metric, flag it and do not compare across the change as if nothing happened.
 
 Prefer the median over the average for per-post numbers. One viral post can drag an average far from what a typical post does.
+
+Do not add up reach. Reach counts unique accounts, and the same person can see many posts in a month, so the sum of per-post reach is larger than the month's real reach. Use the platform's own reach figure for the whole period, and do not add reach across platforms as if it were unique people. Views and engagements can be summed; reach and unique visitors cannot.
+
+State which engagement rate you use, because the three common ones give very different numbers for the same post: engagements divided by reach, by views (impressions), or by followers. Pick one, write it in the definitions, and never compare a rate from one method with a rate from another.
+
+Worked example with hypothetical numbers. A post has 120 engagements and a reach of 3,000: 120 / 3,000 = 4.0%. The same post with 5,000 views is 120 / 5,000 = 2.4% by views. With 10,000 followers it is 1.2% by followers. Percent change month on month is (this month - last month) / last month: reach going from 8,000 to 10,000 is 2,000 / 8,000 = 25% up.
 
 Posts published in the last days of the month have had less time to collect results. Either pull the data a week after month end, or mark those posts as early numbers and revisit them in the next report.
 

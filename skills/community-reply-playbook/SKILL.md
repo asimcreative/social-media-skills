@@ -1,10 +1,10 @@
 ---
 name: community-reply-playbook
-description: Sets up how a brand answers comments, mentions and direct messages, with a daily check routine, reply types, tone rules, saved replies that still sound human, routing to sales or support, response time goals and privacy rules, and drafts replies for the user to approve. Use when someone asks "how should we reply to comments", "community management", "reply templates", "DM responses", "how fast should we answer", or pastes comments and wants replies.
+description: Sets up how a brand answers comments, mentions and direct messages, with a daily check routine, reply types, tone rules, saved replies that still sound human, routing to sales or support, response time goals and privacy rules, and drafts replies for the user to approve. Use when someone asks "how should we reply to comments", "community management plan", "DM reply templates", "saved replies for Instagram or Facebook", "how fast should we answer messages", or pastes comments and wants replies.
 license: MIT
 ---
 
-# Community Reply Playbook
+# Community Management Reply Playbook
 
 Replies are where followers become customers and where small problems either end or grow. An account that answers well, quickly and like a person builds trust that no single post can. This skill sets up the routine and the rules, and drafts replies the user approves before they go out.
 

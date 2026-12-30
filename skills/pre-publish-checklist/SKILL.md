@@ -1,10 +1,10 @@
 ---
 name: pre-publish-checklist
-description: Runs a final check on a social post before it goes live, covering facts, spelling, links and tracking, tags and handles, image and video quality, captions and alt text, disclosure, rights and permissions, timing against the news, the right account, and approval, and reports pass or fix per line. Use when someone says "check this post before I publish", "proofread my post", "is this ready to go", "pre-publish check", "review before scheduling", or hands over a finished post or a batch of scheduled posts.
+description: Runs a final check on a social post before it goes live, covering facts, spelling, links and tracking, handles, image and video quality, captions and alt text, ad disclosure, rights, music licences, timing against the news, the right account and approval, and reports pass or fix per line. Use when someone says "check this post before I publish", "proofread my post", "is this ready to go", "social media post checklist", "review before scheduling", or hands over a finished post or a batch of scheduled posts.
 license: MIT
 ---
 
-# Pre-Publish Checklist
+# Social Media Pre-Publish Checklist
 
 Most social media mistakes that become screenshots are small: a wrong date, a broken link, a tag on the wrong account, a cheerful post during bad news, a missing ad label. A two-minute check catches nearly all of them. This skill runs the same list on every post and returns a clear pass or fix for each line.
 
@@ -30,6 +30,7 @@ CONTENT
 
 LINKS AND TAGS
 [ ] Every link opens, on a phone, to the right page
+[ ] Link preview (title and image) is correct where the platform builds one
 [ ] Tracking tags present and in the team's naming format, if used
 [ ] Every handle points to the intended account (open each one)
 [ ] Hashtags checked: on topic, not restricted, camel case for multi-word tags
